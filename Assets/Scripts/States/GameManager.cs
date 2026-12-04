@@ -1,17 +1,16 @@
 using UnityEngine;
-using UnityEngine.InputSystem.LowLevel;
 
 public class GameManager : MonoBehaviour
 {
     //Estado actual
-    private IState currentStatus;
+    IState currentStatus;
     
     void Start()
     {
-        ChangeState();
+        //PonerPantallaPrincipal (no crear objeto)
+        ChangeState(new CreateObject());
     }
 
-    // Update is called once per frame
     void Update()
     {
         if ( currentStatus != null)
@@ -20,17 +19,17 @@ public class GameManager : MonoBehaviour
             currentStatus.Execute(this);
         }
     }
-    public void ChangeState()
+    public void ChangeState(IState newState)
     {
        
         if (currentStatus != null)
         {
             //Si estamos en un estado este se sale
-            currentStatus.Exit.(this);
+            currentStatus.Exit(this);
         }
         //Pasamos a un nuevo estado
         currentStatus = newState;
         //Entra al nuevo estado
-        currentStatus.Enter.(this);
+        currentStatus.Enter(this);
     }
 }
