@@ -6,8 +6,8 @@ public class Rotate : IState
     {
         throw new System.NotImplementedException();
     }
-
-    public void Execute(GameManager Game)
+   
+    public void Update(GameManager Game)
     {
         throw new System.NotImplementedException();
     }
@@ -16,4 +16,5 @@ public class Rotate : IState
     {
         throw new System.NotImplementedException();
     }
+
 }

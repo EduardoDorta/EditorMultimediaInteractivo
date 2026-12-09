@@ -2,13 +2,16 @@ using UnityEngine;
 
 public class GameManager : MonoBehaviour
 {
+    [SerializeField]
+    GameObject UIPrincipal;
     //Estado actual
     IState currentStatus;
     
     void Start()
     {
-        //PonerPantallaPrincipal (no crear objeto)
-        ChangeState(new CreateObject());
+        //PonerPantallaPrincipal
+        ChangeState(new StateNeutral());
+        UIPrincipal.SetActive(true);
     }
 
     void Update()
@@ -16,8 +19,16 @@ public class GameManager : MonoBehaviour
         if ( currentStatus != null)
         {
             //Si estamos en un estado este se ejecuta
-            currentStatus.Execute(this);
+            currentStatus.Update(this);
         }
+       Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
+       RaycastHit hit;
+        if (Physics.Raycast(ray, out hit))
+        {
+           
+        }
+
+
     }
     public void ChangeState(IState newState)
     {

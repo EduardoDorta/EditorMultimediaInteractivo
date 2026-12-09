@@ -5,7 +5,7 @@ using System.Runtime.CompilerServices;
 
 public interface IState
 {
-    void Execute(GameManager Game);
     void Enter(GameManager Game);
+    void Update(GameManager Game);
     void Exit(GameManager Game);
 }
