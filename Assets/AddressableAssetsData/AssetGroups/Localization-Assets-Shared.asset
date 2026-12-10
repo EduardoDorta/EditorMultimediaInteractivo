@@ -14,7 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
   m_GroupName: Localization-Assets-Shared
   m_GUID: 99c4f042e7cf8a445ad1db162b06d1ed
-  m_SerializeEntries: []
+  m_SerializeEntries:
+  - m_GUID: b998bab01831701458cb929e83504995
+    m_Address: Assets/Localization table/New Table Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 1
   m_Settings: {fileID: 11400000, guid: cd87f66f695f77a439a6fd2f0b3dd8b8, type: 2}
   m_SchemaSet:

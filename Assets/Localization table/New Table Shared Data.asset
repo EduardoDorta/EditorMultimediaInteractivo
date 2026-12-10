@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: New Table Shared Data
   m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
   m_TableCollectionName: New Table
-  m_TableCollectionNameGuidString: 00000000000000000000000000000000
+  m_TableCollectionNameGuidString: b998bab01831701458cb929e83504995
   m_Entries: []
   m_Metadata:
     m_Items: []

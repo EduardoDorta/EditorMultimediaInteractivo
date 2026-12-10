@@ -1,2 +1,18 @@
 fileFormatVersion: 2
 guid: 41edc7681e9bd1e48bcc2a574c4a5c86
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - uIObjects: {instanceID: 0}
+  - uIPrincipal: {instanceID: 0}
+  - objectA: {instanceID: 0}
+  - objectB: {instanceID: 0}
+  - objectC: {instanceID: 0}
+  - objectD: {instanceID: 0}
+  - puntoSpawn: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

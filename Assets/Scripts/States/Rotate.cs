@@ -4,17 +4,17 @@ public class Rotate : IState
 {
     public void Enter(GameManager Game)
     {
-        throw new System.NotImplementedException();
+        Debug.Log("Rotar");
     }
    
     public void Update(GameManager Game)
     {
-        throw new System.NotImplementedException();
+        
     }
 
     public void Exit(GameManager Game)
     {
-        throw new System.NotImplementedException();
+        
     }
 
 }

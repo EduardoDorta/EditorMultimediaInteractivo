@@ -14,7 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
   m_GroupName: Localization-String-Tables-English (en)
   m_GUID: 9f3c309944198dd45a2fed9ee6064e39
-  m_SerializeEntries: []
+  m_SerializeEntries:
+  - m_GUID: e9c973626e1240b4abc80ec240024565
+    m_Address: New Table_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 1
   m_Settings: {fileID: 11400000, guid: cd87f66f695f77a439a6fd2f0b3dd8b8, type: 2}
   m_SchemaSet:
