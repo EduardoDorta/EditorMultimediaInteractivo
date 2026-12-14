@@ -1,3 +1,4 @@
+using Unity.AppUI.UI;
 using UnityEngine;
 
 public class GameManager : MonoBehaviour
@@ -5,8 +6,8 @@ public class GameManager : MonoBehaviour
     //LA UI DE OBJECTOS
     public GameObject uIObjects;
     //LA UI PRINCIPAL
-    [SerializeField]
-    GameObject uIPrincipal;
+    
+    public GameObject uIPrincipal;
     //LOS OBJETOS PARA INSTANCIAR
     [SerializeField]
     GameObject objectA;
@@ -19,6 +20,10 @@ public class GameManager : MonoBehaviour
     //PUNTO DONDE APARECE OBJETOS AL CREARSE
     [SerializeField]
     GameObject puntoSpawn;
+    [SerializeField]
+    GameObject paleta;
+    [SerializeField]
+    Material red;
     //Estado actual
     IState currentStatus;
     
@@ -28,6 +33,7 @@ public class GameManager : MonoBehaviour
         ChangeState(new StateNeutral());
         uIPrincipal.SetActive(true);
         uIObjects.SetActive(false);
+        paleta.SetActive(true);
         Debug.Log("cambia de estado");
     }
 
@@ -84,7 +90,11 @@ public class GameManager : MonoBehaviour
     {
         ChangeState(new Eliminate());
     }
-  
+    public void SetPersonalizeState()
+    {
+        ChangeState(new StatePersonalize());
+    }
+
     public void SpawnObjectA()
     {
         Instantiate(objectA,puntoSpawn.transform.position,puntoSpawn.transform.rotation); 
@@ -103,5 +113,10 @@ public class GameManager : MonoBehaviour
     public void SpawnObjectD()
     {
         Instantiate(objectD, puntoSpawn.transform.position, puntoSpawn.transform.rotation);
+    }
+
+    public void ChangeRed()
+    {
+
     }
 }
